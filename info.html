@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Information</title>
+  <link rel="icon" href="img/bear_brown.png" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Kurenaido&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <a href="index.html"><p class="top">TOPへ戻る</p></a>
+  <main>
+    <h1>Info</h1>
+    <div class="info">
+      <!-- 1つめ -->
+      <div class="article" id="info-01">
+        <h4>新メニュー登場<br>(25/9/17更新)</h4>
+        <img src="img/info01.png" alt="新メニューの画像">
+        <p>
+          新しい季節のメニューが登場しました。木苺のタルトと季節のフルーツパンケーキは今だけの限定メニューです。ぜひ爽やかな味わいをお試しください。
+        </p>
+      </div>
+      <!-- 2つめ -->
+      <div class="article" id="info-02">
+        <h4>営業時間変更のお知らせ<br>(25/8/26更新)</h4>
+        <img src="img/info02.png" alt="お店のロゴ画像">
+        <p>
+          8月1日（月）より営業時間が変更となります。新しい営業時間は10:00～18:00（ラストオーダー17:30）です。ご来店の際はお時間にご注意ください。
+        </p>
+      </div>
+      <!-- 3つめ -->
+      <div class="article" id="info-03">
+        <h4>期間限定ドリンク<br>(25/8/12更新)</h4>
+        <img src="img/info03.png" alt="限定ドリンクの画像">
+        <p>
+          タピオカミルクティーが夏限定のドリンクメニューに加わりました。原材料にこだわったドリンクとケーキをお楽しみいただけます。ぜひご賞味ください！
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <!-- CSS -->
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      color: #ddd;
+    }
+
+    body {
+      background-image: url('img/back-img.png');
+      background-size: cover;      
+      background-size: contain;
+    }
+
+    .top {
+      background-color: #7D8ABC;
+      width: 800px;
+      padding: 20px 0 0 20px;
+      margin: 0 auto;
+    }
+
+    p, h1, h4 {
+    font-family: 'Zen Kurenaido', Klee One, Noto Sans JP;
+    }
+
+    main {
+      max-width: 800px;
+      margin: 0 auto;
+      background-color: #7D8ABC;
+      padding-bottom: 80px;
+    }
+
+    h1 {
+      text-align: center;
+      padding: 40px 0 0 0;
+      font-size: 40px;
+      letter-spacing: 4px;
+      font-weight: bold;
+    }
+
+    h4 {
+      font-size: 20px;
+    }
+
+    .article {
+      margin-top: 72px;
+      text-align: center;
+    }
+
+    .article img {
+      border-radius: 50%;
+      margin-top: 16px;
+    }
+
+    .article p {
+      margin: 20px 160px 0;
+      text-align: left;
+    }
+
+    /* メディアクエリ */
+    @media (max-width: 800px) {
+      .article p { 
+        width: 300px;
+        margin: 0 auto;
+        font-size: 16px;
+      }
+    }
+
+    @media (max-width: 500px) {
+      .article img {
+        width: 100%;
+      }
+
+       .info {
+        width: 100%;
+       }
+  }
+  </style>
+</body>
+</html>

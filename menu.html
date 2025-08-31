@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>メニュー</title>
+  <link rel="icon" href="img/bear_brown.png" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Kurenaido&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <a href="index.html"><p class="top">TOPへ戻る</p></a>
+  <main>
+    <header>
+      <h1>Menu</h1>
+    </header>
+    <div class="menu">
+      <!-- ここから1つ目 -->
+      <div class="back">
+        <div class="cake">
+          <div class="img">
+            <img src="img/cake01.png" alt="パンケーキの画像" width="720px" id="cake01">
+          </div>
+          <div class="text">
+            <h2>パンケーキ</h2>
+            <h3>￥890</h3>
+            <h4>お持ち帰りも承っております</h4>
+            <p>
+              当店の看板メニュー、ふわふわパンケーキ。<br>
+              シロップをたっぷりかけて、素朴な味わいをお楽しみください。<br>
+              シンプルだからこそ、心に残る美味しさです。
+            </p>
+          </div>
+        </div>
+        <!-- ここから2つ目 -->
+        <div class="cake">
+          <div class="img">
+            <img src="img/cake02.png" alt="ベリーケーキの画像" width="720px" id="cake02">
+          </div>
+          <div class="text">
+            <h2>ベリーケーキ</h2>
+            <h3>￥790</h3>
+            <h4>季節により果実の産地が異なります</h4>
+            <p>
+              たっぷりのベリーが彩る、ベリーケーキ。<br>
+              フレッシュな酸味とケーキの食感が絶妙に調和します。<br>
+              シンプルで華やかな味わいです。
+            </p>
+          </div>
+        </div>
+        <!-- ここから3つ目 -->
+        <div class="cake">
+          <div class="img">
+            <img src="img/cake03.png" alt="チーズケーキの画像" width="720px" id="cake03">
+          </div>
+          <div class="text">
+            <h2>チーズケーキ</h2>
+            <h3>￥690</h3>
+            <h4>お持ち帰りも承っております</h4>
+            <p>
+              濃厚でクリーミーなチーズケーキ。<br>
+              一口食べれば、チーズの深い風味が口いっぱいに広がります。<br>
+              しっとりとした食感で、どんな時にもぴったりのデザートです。
+            </p>
+          </div>
+        </div>
+        <!-- ここから4つ目 -->
+        <div class="cake">
+          <div class="img">
+            <img src="img/cake04-menu.jpg" alt="ショートケーキの画像" width="720px" height="320px" id="cake04">
+          </div>
+          <div class="text">
+            <h2>ショートケーキ</h2>
+            <h3>￥890</h3>
+            <h4>季節により果実の産地が異なります</h4>
+            <p>
+              さっぱりとした味わいのショートケーキ。<br>
+              苺の酸味と甘みが生クリームと相性抜群です。<br>
+              迷ったときにはまずおすすめしたい、定番のデザートです。
+            </p>
+          </div>
+        </div>
+      </div>
+  </main>
+
+  <!-- CSS -->
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #FFF8DB;
+    }
+
+    .top {
+      color: #304463;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    p, h1, h2, h3, h4 {
+      font-family: 'Zen Kurenaido', Klee One, Noto Sans JP;
+    }
+
+    header {
+      text-align: center;
+    }
+
+    h1 {
+      margin-top: 8px;
+    }
+
+    .menu {
+      border-radius: 10%;
+      width: 100%;
+      margin: 0 auto;
+      margin: 80px 0;
+    }
+
+    .back {
+      margin: 0 auto;
+      width: 1400px;
+    }
+
+    .menu img, .text {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .cake {
+      display: flex;
+      margin-top: 60px;
+    }
+
+    img {
+      margin-left: 80px;
+      border-radius: 60px;
+      position: relative;
+    }
+
+    h2 {
+      font-size: 32px;
+      margin-top: 80px;
+    }
+
+    h3 {
+      font-size: 24px;
+      margin-top: 24px;
+    }
+
+    p {
+      margin-top: 56px;
+    }
+
+    h2, h3, h4, p {
+      margin-left: 96px;
+      color: #ccc;
+    }
+
+    .text {
+      width: 600px;
+      background-color: #304463;
+      height: 480px;
+      margin-left: -60px;
+      border-radius: 50px;
+    }
+
+    /* メディアクエリ */
+    @media (max-width: 1400px) {
+      .cake {
+        display: block;
+      }
+
+      .menu img {
+        display: block;
+        margin: 0 auto;
+      }
+
+      .cake .text {
+        display: block;
+        margin: 0 auto;
+      }
+
+      .text {
+        height: 100%;
+        padding-bottom: 20px;
+      }
+    }
+  </style>
+</body>
+</html>
